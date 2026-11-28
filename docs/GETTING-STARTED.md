@@ -14,8 +14,9 @@ distribution channel.
 Windows 10 is not supported. These installation and connection steps target
 Windows 11 only.
 
-FOLD creates an **extended virtual monitor**. It is not a screen mirror. Move
-an app window onto that monitor to show it on the tablet.
+FOLD adds a **virtual monitor** to Windows, and you choose how to use it. Extend
+it to give the Android device its own workspace (move an app window onto that
+monitor to show it there), or duplicate your main screen to show the same picture.
 
 ## 1. Install the Windows host
 
@@ -26,8 +27,8 @@ an app window onto that monitor to show it on the tablet.
 4. Start FOLD from the Start menu or desktop shortcut.
 
 Windows should expose an additional display under **Settings > System >
-Display**. Choose **Extend these displays** if Windows did not do so
-automatically.
+Display**. Choose **Extend these displays** for a separate workspace, or
+**Duplicate these displays** to show the same screen as your PC.
 
 ## 2. Install the Android client
 
