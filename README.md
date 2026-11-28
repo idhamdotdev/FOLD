@@ -48,7 +48,7 @@ virtual-display safety checks remain enabled. The Android APK is unchanged.
 
 | | |
 | --- | --- |
-| **Real extended desktop** | Creates a separate Windows display through the bundled Virtual Display Driver instead of mirroring the primary monitor. |
+| **Extend or duplicate** | Creates a separate Windows display through the bundled Virtual Display Driver. Use Windows display settings to extend it as its own workspace or duplicate your main screen onto it. |
 | **Wi-Fi and USB streaming** | Sends H.264 video over a trusted local network or an ADB USB connection. |
 | **Multi-device USB selection** | Selects the intended authorized Android device when several ADB devices are connected. |
 | **Hardware-preferred encoding** | Uses a compatible Media Foundation hardware encoder when available, with the Microsoft inbox encoder as fallback. |
@@ -104,8 +104,10 @@ virtual-display safety checks remain enabled. The Android APK is unchanged.
 5. For Wi-Fi, place both devices on one trusted private network, select
    **Wi-Fi**, copy the PC IP into Android, press **START**, then **CONNECT**.
 
-FOLD creates an extended monitor, not a mirror. Move a Windows app onto the
-virtual display to show it on the Android device.
+FOLD adds a virtual display to Windows, and you choose how it is used in
+Settings > System > Display. Extend it to give the Android device its own
+workspace (move a Windows app onto the virtual display to show it there), or
+duplicate your main screen to show the same picture on both.
 
 ## Support
 
