@@ -6,7 +6,7 @@ distribution channel.
 ## Before you start
 
 - Windows 11 x64 PC.
-- Android tablet running Android 8.0 or newer.
+- Android phone or tablet running Android 8.0 or newer.
 - A data-capable USB cable, or a trusted private local Wi-Fi network.
 - Administrator approval when the installer configures the Virtual Display
   Driver and input helper.
@@ -37,12 +37,12 @@ Display**. Choose **Extend these displays** for a separate workspace, or
 2. For a direct APK, verify its SHA-256 value and signing fingerprint as
    described in [Verifying downloads](VERIFYING-DOWNLOADS.md), then allow
    installation from that source when Android asks.
-3. Open FOLD on the tablet.
+3. Open FOLD on the Android device.
 
 ## 3. Connect over USB (recommended)
 
 1. Enable Android **Developer options** and **USB debugging**.
-2. Connect the tablet with a data-capable USB cable.
+2. Connect the Android device with a data-capable USB cable.
 3. Accept the PC fingerprint on Android after verifying it.
 4. In Windows FOLD, select **USB (ADB)**.
 5. If multiple ADB devices are present, choose the intended device from the
