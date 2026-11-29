@@ -6,7 +6,7 @@
 
 **Fast Operational Link Display**
 
-**Turn an Android phone or tablet into an extended display for a Windows 11 PC.**
+**Use an Android device as an extended or duplicated display for a Windows 11 PC.**
 
 Free to use, works offline, and no account is required.
 
